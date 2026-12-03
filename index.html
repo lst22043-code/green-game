@@ -3,7 +3,7 @@
         window.__firebase_config = firebaseConfig;
         window.__initial_auth_token = initialAuthToken;
         window.__app_id = appId;
-            })("\n{\n  \"apiKey\": \"AIzaSyCqyCcs2R2e7AegGjvFAwG98wlamtbHvZY\",\n  \"authDomain\": \"bard-frontend.firebaseapp.com\",\n  \"projectId\": \"bard-frontend\",\n  \"storageBucket\": \"bard-frontend.firebasestorage.app\",\n  \"messagingSenderId\": \"175205271074\",\n  \"appId\": \"1:175205271074:web:2b7bd4d34d33bf38e6ec7b\"\n}\n",null,"c_6985dc429e53e342_color_obstacle_game.html-770")</script><script data-bard-client-injected="true">
+            })("\n{\n  \"apiKey\": \"AIzaSyCqyCcs2R2e7AegGjvFAwG98wlamtbHvZY\",\n  \"authDomain\": \"bard-frontend.firebaseapp.com\",\n  \"projectId\": \"bard-frontend\",\n  \"storageBucket\": \"bard-frontend.firebasestorage.app\",\n  \"messagingSenderId\": \"175205271074\",\n  \"appId\": \"1:175205271074:web:2b7bd4d34d33bf38e6ec7b\"\n}\n","eyJhbGciOiJSUzI1NiIsImtpZCI6IjExNjRiNzdiNDMzZDdhMDAyMWI4NjE4YjhjYTU3ZTMyZGI5MWUxMTMiLCJ0eXAiOiJKV1QifQ.eyJzdWIiOiJmaXJlYmFzZS1hZG1pbnNkay1mYnN2Y0BiYXJkLWZyb250ZW5kLmlhbS5nc2VydmljZWFjY291bnQuY29tIiwiYXVkIjoiaHR0cHM6Ly9pZGVudGl0eXRvb2xraXQuZ29vZ2xlYXBpcy5jb20vZ29vZ2xlLmlkZW50aXR5LmlkZW50aXR5dG9vbGtpdC52MS5JZGVudGl0eVRvb2xraXQiLCJ1aWQiOiIxNzkwMTA0NjY2MDgyODA5NzE0MSIsImlzcyI6ImZpcmViYXNlLWFkbWluc2RrLWZic3ZjQGJhcmQtZnJvbnRlbmQuaWFtLmdzZXJ2aWNlYWNjb3VudC5jb20iLCJjbGFpbXMiOnsiYXBwSWQiOiJjXzY5ODVkYzQyOWU1M2UzNDJfY29sb3Jfb2JzdGFjbGVfZ2FtZS5odG1sLTY3MCJ9LCJleHAiOjE3OTYzMDUzNzAsImlhdCI6MTc5NjMwMTc3MCwiYWxnIjoiUlMyNTYifQ.cZ7mrsfMzQawGUGoSnoykGqUU53qtKOMeed8eFvvWxJs9fEHAiRCL44qpJNKgX-IvtrHfmi9N9ScbnZEWjvqxp5AOfdH9p5War9Eq1G9Qdh7EJvivT-xwACjGyya1ZlmO0PfS3Bn4XBXc6mIC1iT1eS509qKyJhCV1ahWij6BzLY9VZbbEHOqMUbT078Ffts4kDqaq0kILn1vXVdsgCQsGVTDIYNvxacCk_U3VUxrB52fhGL29tjIVPWnDqz4c2GWwgUVRcRdzn_lDMNLKonpRCQffkvJ1bfn7nxfnvZQ3KhQOtjJTvpMxf7ZMYrDFgUWI4KoDdkYddEsKs5ehOxZA","c_6985dc429e53e342_color_obstacle_game.html-670")</script><script data-bard-client-injected="true">
   document.addEventListener('input', (event) => {
     if (event.target && (event.target.isContentEditable || event.target.hasAttribute('contenteditable'))) {
       const clonedDoc = document.cloneNode(true);
@@ -851,7 +851,7 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
       align-items: center;
     }
 
-    /* 顶部控制栏：仅保留标题、复制代码、翻译、声音与 QR Code */
+    /* 顶部控制栏：标题、复制代码、中英切换、声音开关与 QR Code */
     .top-bar {
       width: 100%;
       display: flex;
@@ -1339,7 +1339,7 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
             <span id="qrHeaderTitle">✨ 扫码即玩 · 分享游戏</span>
             <button id="closeQrBtn" class="qr-close">✕</button>
           </div>
-          <p id="qrSubTitle" style="font-size:11px; color:#94a3b8; margin-bottom:4px;">纯离线本地生成·微信/相机扫码直接开玩</p>
+          <p id="qrSubTitle" style="font-size:11px; color:#94a3b8; margin-bottom:4px;">全球与全国通用·手机微信/相机扫码直接开玩</p>
           <div id="qrcodeContainer" class="qr-box-wrap"></div>
           <div class="url-input-group">
             <input id="customUrlInput" type="text" class="url-input" placeholder="粘贴你的正式网页链接...">
@@ -1585,7 +1585,7 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
           restartBtn: "再玩一次 🔄",
           menuBtn: "返回菜单",
           qrHeader: "✨ 扫码即玩 · 分享游戏",
-          qrSub: "纯离线本地生成·微信/相机扫码直接开玩",
+          qrSub: "全球与全国通用·手机微信/相机扫码直接开玩",
           qrPlaceholder: "粘贴你的正式网页链接...",
           qrUpdate: "更新",
           copyUrl: "复制游戏链接 🔗",
@@ -1626,7 +1626,7 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
           restartBtn: "Play Again 🔄",
           menuBtn: "Main Menu",
           qrHeader: "✨ Scan & Play · Share Game",
-          qrSub: "Offline local QR · Scan with camera or WeChat",
+          qrSub: "Global & Nationwide · Scan with camera or WeChat",
           qrPlaceholder: "Paste your live game URL here...",
           qrUpdate: "Update",
           copyUrl: "Copy Game Link 🔗",
